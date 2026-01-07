@@ -1,0 +1,7 @@
+{
+  "name": "Food Freshness Detector",
+  "description": "An AI-powered utility to check the freshness of fruits and vegetables using Gemini's advanced vision capabilities. Get instant results, confidence scores, and food safety tips.",
+  "requestFramePermissions": [
+    "camera"
+  ]
+}
